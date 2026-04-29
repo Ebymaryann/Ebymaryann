@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Maryann</h1>
 <h3 align="center">A passionate frontend developer from Nigeria</h3>
 
-- 🔭 I’m currently working on [Fresh-Cuisine](https://github.com/Ebymaryann/Fresh-Cuisine)
+- 🔭 I’m currently working on [Task Tracker](https://ebymaryann.github.io/my-tracker/)
 
 - 🌱 I’m currently learning **Responsiveness, Javascript**
 
-- 👯 I’m looking to collaborate on [TechNew-App](https://github.com/Ebymaryann/TechNew-App)
+- 👯 I’m looking to collaborate on [Task Tracker](https://github.com/Ebymaryann/my-tracker)
 
 - 💬 Ask me about **HTML,CSS and JAVASCRIPT**
 
